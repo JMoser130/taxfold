@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jmoser130.github.io/taxfold/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/support.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/soporte.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/support.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/privacy.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/privacy.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/health-data.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/health-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/datos-de-salud.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/health-data.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/datos-de-salud.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/health-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/datos-de-salud.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/health-data.html"/>
+  </url>
+</urlset>
