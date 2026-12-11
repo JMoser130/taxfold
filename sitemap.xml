@@ -40,4 +40,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/datos-de-salud.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/health-data.html"/>
   </url>
+  <url><loc>https://jmoser130.github.io/taxfold/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/terms.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/taxfold/terminos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taxfold/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taxfold/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taxfold/terms.html"/>
+  </url>
 </urlset>
